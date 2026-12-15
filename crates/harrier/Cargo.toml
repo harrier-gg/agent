@@ -14,7 +14,7 @@ futures-util = "0.3"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 anyhow = "1"
-bollard = "0.21.1"
+bollard = "0.22.0"
 regex = "1.13.1"
 cap-std = "4"
 flate2 = "1"
